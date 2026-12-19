@@ -1,0 +1,8 @@
+name = "orvix"
+compatibility_date = "2026-12-19"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "orvix-db"
+database_id = "a9809a16-b8ea-4e64-8133-fd7fc61d3b71"
+migrations_dir = "migrations"
